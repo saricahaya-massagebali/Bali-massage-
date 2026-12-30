@@ -15,11 +15,11 @@ a{color:inherit;text-decoration:none}
 header{height:76px;background:rgba(251,246,233,.96);backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:space-between;padding:0 4%;border-bottom:1px solid #e8dec8;position:sticky;top:0;z-index:20}
 .brand{font-family:Georgia,serif;color:var(--green);font-size:21px;font-weight:bold;letter-spacing:.2px}
 .brand small{display:block;font:10px Arial,sans-serif;letter-spacing:2px;color:#8a7445;margin-top:4px}
-.menu-btn{display:none;border:0;background:var(--green);color:white;border-radius:8px;padding:10px 13px;font-size:20px;cursor:pointer}
+.menu-btn{display:none;border:0;background:var(--green);color:#fff;border-radius:8px;padding:10px 13px;font-size:20px;cursor:pointer}
 nav{display:flex;align-items:center;gap:24px;font:600 13px Arial,sans-serif;color:#35483a}
 nav a{padding:10px 0}
 nav a:hover,nav a.active{color:#9b7938}
-nav .book{background:var(--green);color:fff;color:#fff;padding:12px 18px;border-radius:999px;border:1px solid var(--gold)}
+nav .book{background:var(--green);color:#fff;padding:12px 18px;border-radius:999px;border:1px solid var(--gold)}
 .hero{min-height:310px;background:radial-gradient(circle at 80% 20%,#e8dfc4 0,transparent 33%),linear-gradient(120deg,#fdf9ef,#f1e8d2);display:grid;place-items:center;text-align:center;color:var(--green);padding:55px 20px}
 .hero .eyebrow{color:#8d713b;letter-spacing:4px;font-size:11px;font-weight:bold}
 .hero h1{font:clamp(38px,6vw,58px) Georgia,serif;margin:14px 0 12px}
@@ -36,9 +36,8 @@ main{max-width:1180px;margin:0 auto;padding:62px 22px 80px;background:var(--crea
 .card{position:relative;border:1px solid #e8ddc4;padding:0;background:#e9e2d2;border-radius:16px;overflow:hidden;cursor:pointer;aspect-ratio:4/5;box-shadow:0 10px 30px #263d2514}
 .card img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .5s}
 .card:hover img{transform:scale(1.06)}
-.card:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.48));pointer-events:none}
+.card::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.48));pointer-events:none}
 .card span{position:absolute;bottom:15px;left:15px;right:15px;text-align:left;color:#fff;font:16px Georgia,serif;z-index:1;text-shadow:0 1px 4px #000}
-.note{margin:25px auto 0;text-align:center;color:#858b84;font-size:12px;line-height:1.6}
 .cta{background:var(--green);color:#fff;text-align:center;padding:68px 20px 76px}
 .cta h2{font:30px Georgia,serif;margin:0 0 10px}
 .cta p{color:#e1e9e3;font-size:14px;margin:0 0 22px}
@@ -47,19 +46,23 @@ footer{text-align:center;padding:24px;background:#0c2c1b;color:#d8e1d7;font:12px
 .lightbox{display:none;position:fixed;inset:0;background:rgba(7,17,13,.94);z-index:50;align-items:center;justify-content:center;padding:25px}
 .lightbox.open{display:flex}
 .lightbox img{max-width:min(100%,1000px);max-height:85vh;object-fit:contain;border-radius:4px}
-.close{position:absolute;top:18px;right:24px;color:white;background:none;border:0;font-size:36px;cursor:pointer}
+.close{position:absolute;top:18px;right:24px;color:#fff;background:none;border:0;font-size:36px;cursor:pointer}
 .wa-float{position:fixed;right:18px;bottom:18px;z-index:40;display:inline-flex;align-items:center;gap:8px;background:#123d27;color:#fff;border:1.5px solid #c5a45d;border-radius:999px;padding:11px 16px;font:700 .86rem Arial,sans-serif;box-shadow:0 10px 26px rgba(18,61,39,.35);transition:transform .2s,background .2s}
-.wa-float:hover{background:#1c5637;transform:translateY(-2px)}
+.wa-float:hover{background:var(--green2);transform:translateY(-2px)}
 .wa-float svg{width:20px;height:20px;fill:#f4dfaa;flex:0 0 auto}
 @media(max-width:850px){.grid{grid-template-columns:repeat(3,1fr)}nav{gap:17px}}
 @media(max-width:650px){
- header{height:68px;padding:0 5%}.menu-btn{display:block}
- nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--cream);padding:12px 6% 20px;box-shadow:0 12px 18px #152b2018;flex-direction:column;align-items:stretch;gap:2px}
- nav.open{display:flex}nav a{padding:13px 4px;border-bottom:1px solid #e8dec8}
- nav .book{text-align:center;margin-top:8px;border:0}
- .hero{min-height:260px}.grid{grid-template-columns:repeat(2,1fr);gap:11px}
- main{padding:45px 14px 60px}.intro h2{font-size:29px}
- .wa-float{right:14px;bottom:14px;padding:10px 14px;font-size:.82rem}
+  header{height:68px;padding:0 5%}
+  .menu-btn{display:block}
+  nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--cream);padding:12px 6% 20px;box-shadow:0 12px 18px #152b2018;flex-direction:column;align-items:stretch;gap:2px}
+  nav.open{display:flex}
+  nav a{padding:13px 4px;border-bottom:1px solid #e8dec8}
+  nav .book{text-align:center;margin-top:8px;border:0}
+  .hero{min-height:260px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:11px}
+  main{padding:45px 14px 60px}
+  .intro h2{font-size:29px}
+  .wa-float{right:14px;bottom:14px;padding:10px 14px;font-size:.82rem}
 }
 </style>
 </head>
@@ -96,33 +99,32 @@ footer{text-align:center;padding:24px;background:#0c2c1b;color:#d8e1d7;font:12px
   <div class="filters" aria-label="Gallery filters">
     <button class="filter active" data-filter="all">All Photos</button>
     <button class="filter" data-filter="massage">Massage</button>
-    <button class="filter" data-filter="spa">Spa & Treatment</button>
+    <button class="filter" data-filter="spa">Spa &amp; Treatment</button>
     <button class="filter" data-filter="ambience">Our Experience</button>
   </div>
 
   <section class="grid" id="gallery" aria-label="Photo gallery">
     <button class="card" data-category="massage"><img src="gallery-01.jpg" alt="Balinese massage treatment" loading="lazy"><span>Balinese Massage</span></button>
-    <button class="card" data-category="massage"><img src="gallery-02.jpg" alt="Relaxing massage service" loading="lazy"><span>Thai Massage</span></button>
-    <button class="card" data-category="spa"><img src="gallery-03.jpg" alt="Lymphatic Drainage" loading="lazy"><span>Lymphatic Drainage</span></button>
-    <button class="card" data-category="ambience"><img src="gallery-04.jpg" alt="Facial Massage" loading="lazy"><span>Facial Massage</span></button>
-    <button class="card" data-category="massage"><img src="gallery-05.jpg" alt="Facial Scrub" loading="lazy"><span>Facial Scrub</span></button>
-    <button class="card" data-category="spa"><img src="gallery-06.jpg" alt="Eyelash Extensions" loading="lazy"><span>Eyelash Extensions</span></button>
-    <button class="card" data-category="spa"><img src="gallery-07.jpg" alt="Salt Body Scrub" loading="lazy"><span>Salt Body Scrub</span></button>
-    <button class="card" data-category="ambience"><img src="gallery-08.jpg" alt="Eyelash Extension" loading="lazy"><span>Eyelash Extension</span></button>
-    <button class="card" data-category="massage"><img src="gallery-09.jpg" alt="Body Scrub" loading="lazy"><span>Body Scrub</span></button>
-    <button class="card" data-category="massage"><img src="gallery-10.jpg" alt="Relaxing Head & Face Spa Massage" loading="lazy"><span>Relaxing Head & Face Spa Massage</span></button>
-    <button class="card" data-category="spa"><img src="gallery-11.jpg" alt="Head & Scalp Massage" loading="lazy"><span>Head & Scalp Massage</span></button>
-    <button class="card" data-category="spa"><img src="gallery-12.jpg" alt="Back & Shoulder Massage" loading="lazy"><span>Back & Shoulder Massage</span></button>
-    <button class="card" data-category="ambience"><img src="gallery-13.jpg" alt="Deep Tissue Back Massage" loading="lazy"><span>Deep Tissue Back Massage</span></button>
-    <button class="card" data-category="massage"><img src="gallery-14.jpg" alt="Hydrating Facial Massage" loading="lazy"><span>Hydrating Facial Massage</span></button>
-    <button class="card" data-category="spa"><img src="gallery-15.jpg" alt="Foot Reflexology" loading="lazy"><span>Foot Reflexology</span></button>
-    <button class="card" data-category="ambience"><img src="gallery-16.jpg" alt="Hot Stone Massage" loading="lazy"><span>Hot Stone Massage</span></button>
-    <button class="card" data-category="massage"><img src="gallery-17.jpg" alt="Sugar Oil Body Scrub" loading="lazy"><span>Sugar Oil Body Scrub</span></button>
-    <button class="card" data-category="spa"><img src="gallery-18.jpg" alt="Aromatherapy Body Massage" loading="lazy"><span>Aromatherapy Body Massage</span></button>
-    <button class="card" data-category="ambience"><img src="gallery-19.jpg" alt="Lulur Eksfoliasi Tubuh" loading="lazy"><span>Lulur Eksfoliasi Tubuh</span></button>
-    <button class="card" data-category="ambience"><img src="gallery-20.jpg" alt="Prenatal Massage" loading="lazy"><span>Prenatal Massage</span></button>
+    <button class="card" data-category="massage"><img src="gallery-02.jpg" alt="Thai massage treatment" loading="lazy"><span>Thai Massage</span></button>
+    <button class="card" data-category="spa"><img src="gallery-03.jpg" alt="Lymphatic drainage treatment" loading="lazy"><span>Lymphatic Drainage</span></button>
+    <button class="card" data-category="ambience"><img src="gallery-04.jpg" alt="Facial massage treatment" loading="lazy"><span>Facial Massage</span></button>
+    <button class="card" data-category="massage"><img src="gallery-05.jpg" alt="Facial scrub treatment" loading="lazy"><span>Facial Scrub</span></button>
+    <button class="card" data-category="spa"><img src="gallery-06.jpg" alt="Eyelash extensions treatment" loading="lazy"><span>Eyelash Extensions</span></button>
+    <button class="card" data-category="spa"><img src="gallery-07.jpg" alt="Salt body scrub treatment" loading="lazy"><span>Salt Body Scrub</span></button>
+    <button class="card" data-category="ambience"><img src="gallery-08.jpg" alt="Eyelash extension service" loading="lazy"><span>Eyelash Extension</span></button>
+    <button class="card" data-category="massage"><img src="gallery-09.jpg" alt="Body scrub treatment" loading="lazy"><span>Body Scrub</span></button>
+    <button class="card" data-category="massage"><img src="gallery-10.jpg" alt="Relaxing head and face spa massage" loading="lazy"><span>Relaxing Head &amp; Face Spa Massage</span></button>
+    <button class="card" data-category="spa"><img src="gallery-11.jpg" alt="Head and scalp massage" loading="lazy"><span>Head &amp; Scalp Massage</span></button>
+    <button class="card" data-category="spa"><img src="gallery-12.jpg" alt="Back and shoulder massage" loading="lazy"><span>Back &amp; Shoulder Massage</span></button>
+    <button class="card" data-category="ambience"><img src="gallery-13.jpg" alt="Deep tissue back massage" loading="lazy"><span>Deep Tissue Back Massage</span></button>
+    <button class="card" data-category="massage"><img src="gallery-14.jpg" alt="Hydrating facial massage" loading="lazy"><span>Hydrating Facial Massage</span></button>
+    <button class="card" data-category="spa"><img src="gallery-15.jpg" alt="Foot reflexology treatment" loading="lazy"><span>Foot Reflexology</span></button>
+    <button class="card" data-category="ambience"><img src="gallery-16.jpg" alt="Hot stone massage treatment" loading="lazy"><span>Hot Stone Massage</span></button>
+    <button class="card" data-category="massage"><img src="gallery-17.jpg" alt="Sugar oil body scrub treatment" loading="lazy"><span>Sugar Oil Body Scrub</span></button>
+    <button class="card" data-category="spa"><img src="gallery-18.jpg" alt="Aromatherapy body massage" loading="lazy"><span>Aromatherapy Body Massage</span></button>
+    <button class="card" data-category="ambience"><img src="gallery-19.jpg" alt="Lulur body exfoliation treatment" loading="lazy"><span>Lulur Eksfoliasi Tubuh</span></button>
+    <button class="card" data-category="ambience"><img src="gallery-20.jpg" alt="Prenatal massage treatment" loading="lazy"><span>Prenatal Massage</span></button>
   </section>
-  <p class="note">Photo tip: upload your own photos into the <strong>images</strong> folder using the filenames gallery-01.jpg to gallery-20.jpg. The cover image uses <strong>gallery-cover.jpg</strong>.</p>
 </main>
 
 <section class="cta">
@@ -143,22 +145,52 @@ footer{text-align:center;padding:24px;background:#0c2c1b;color:#d8e1d7;font:12px
 </a>
 
 <script>
-const menuBtn=document.getElementById('menuBtn');
-const nav=document.getElementById('nav');
-menuBtn.addEventListener('click',()=>{const opened=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',opened?'true':'false');menuBtn.textContent=opened?'✕':'☰';});
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
-document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
- document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
- document.querySelectorAll('.card').forEach(card=>card.style.display=(btn.dataset.filter==='all'||card.dataset.category===btn.dataset.filter)?'block':'none');
-}));
-const lightbox=document.getElementById('lightbox'),large=document.getElementById('lightboxImg');
-document.querySelectorAll('.card').forEach(card=>card.addEventListener('click',()=>{
- const img=card.querySelector('img');large.src=img.src;large.alt=img.alt;lightbox.classList.add('open');
-}));
-function closeBox(){lightbox.classList.remove('open');large.src='';}
-document.getElementById('closeLightbox').addEventListener('click',closeBox);
-lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeBox();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBox();});
+const menuBtn = document.getElementById('menuBtn');
+const nav = document.getElementById('nav');
+menuBtn.addEventListener('click', () => {
+  const opened = nav.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', opened ? 'true' : 'false');
+  menuBtn.textContent = opened ? '✕' : '☰';
+});
+nav.querySelectorAll('a').forEach((a) => {
+  a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.textContent = '☰';
+  });
+});
+
+document.querySelectorAll('.filter').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter').forEach((b) => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.card').forEach((card) => {
+      card.style.display = (btn.dataset.filter === 'all' || card.dataset.category === btn.dataset.filter) ? 'block' : 'none';
+    });
+  });
+});
+
+const lightbox = document.getElementById('lightbox');
+const large = document.getElementById('lightboxImg');
+document.querySelectorAll('.card').forEach((card) => {
+  card.addEventListener('click', () => {
+    const img = card.querySelector('img');
+    large.src = img.src;
+    large.alt = img.alt;
+    lightbox.classList.add('open');
+  });
+});
+function closeBox() {
+  lightbox.classList.remove('open');
+  large.src = '';
+}
+document.getElementById('closeLightbox').addEventListener('click', closeBox);
+lightbox.addEventListener('click', (e) => {
+  if (e.target === lightbox) closeBox();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeBox();
+});
 </script>
 </body>
 </html>
