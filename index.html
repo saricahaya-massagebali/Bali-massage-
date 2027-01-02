@@ -61,6 +61,12 @@ nav{display:flex;gap:22px;font:600 .88rem Arial,sans-serif;color:#35483a}nav a:h
 .contact{background:var(--green);color:#fff;text-align:center;padding:84px 0}
 .contact h2{font-size:clamp(2rem,4vw,3rem);margin:8px 0}.contact p{font:1rem/1.75 Arial,sans-serif;color:#e0e9df}
 .contact .btn{background:#fff8e9;color:var(--green);border-color:var(--gold);margin-top:18px}
+.map-section{background:#f1ead8;padding:76px 0 82px}
+.map-section .section-head{margin-bottom:30px}
+.map-frame{overflow:hidden;border:6px solid #fffdf7;border-radius:20px;box-shadow:0 14px 38px #263d2518}
+.map-frame iframe{display:block;width:100%;height:430px;border:0}
+.map-action{text-align:center;margin-top:22px}
+@media(max-width:520px){.map-section{padding:54px 0 60px}.map-frame iframe{height:340px}}
 footer{background:#0c2c1b;color:#d8e1d7;padding:24px 0;text-align:center;font:.82rem Arial,sans-serif}
 .wa-float{position:fixed;right:18px;bottom:18px;z-index:40;display:inline-flex;align-items:center;gap:8px;background:#123d27;color:#fff;border:1.5px solid #c5a45d;border-radius:999px;padding:11px 16px;font:700 .86rem Arial,sans-serif;box-shadow:0 10px 26px rgba(18,61,39,.35);transition:transform .2s,background .2s}
 .wa-float:hover{background:#1c5637;transform:translateY(-2px)}
@@ -196,6 +202,28 @@ footer{background:#0c2c1b;color:#d8e1d7;padding:24px 0;text-align:center;font:.8
   <p>Jimbaran, Bali<br>WhatsApp: +62 857-4002-8149</p>
   <a class="btn" href="https://wa.me/6285740028149?text=Hello%20Sari%20Cahaya%2C%20I%27d%20like%20to%20make%20a%20booking." target="_blank" rel="noopener">Book Your Treatment</a>
 </div></section>
+
+<section class="map-section" id="location">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Find Us in Bali</div>
+      <h2>Our Location</h2>
+      <p>Find Sari Healing Massage on Google Maps and get directions to the location.</p>
+    </div>
+    <div class="map-frame">
+      <iframe
+        title="Sari Healing Massage location on Google Maps"
+        src="https://www.google.com/maps?q=-9.190269,113.2625291&z=14&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
+      </iframe>
+    </div>
+    <div class="map-action">
+      <a class="btn" href="https://www.google.com/maps/search/sari+healing+massage/@-9.190269,113.2625291,5z?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Open Google Maps</a>
+    </div>
+  </div>
+</section>
 </main>
 <footer>© <span id="year"></span> EDITOR GABUT Ai™ ALL RIGHTS RESERVED | Sari Cahaya Massage Healing · Jimbaran, Bali</footer>
 
